@@ -2,6 +2,8 @@
 
 **50 game development checks for Codex, Claude Code and Claude Desktop.** Give the skill a screenshot, a gameplay clip, a design idea or a build. It identifies the most consequential problem it can support with evidence and suggests a test you can run next.
 
+These 50 checks come from *Is Your Game Slop?* by **David Norman** ([@1DavidNorman](https://x.com/1DavidNorman)). [Read the original post on X](https://x.com/1DavidNorman/status/2138325847056544116).
+
 [Install with npx](#install) · [Download the skill ZIP](https://github.com/robertparkergames/game-slop-check/releases/download/v1.0.0/game-slop-check.zip) · [Read the skill](skills/game-slop-check/SKILL.md) · [Browse the checks](#the-50-checks)
 
 ## Try a review

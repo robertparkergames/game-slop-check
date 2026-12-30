@@ -2,7 +2,7 @@
 
 **50 game development checks for Codex, Claude Code and Claude Desktop.** Give the skill a screenshot, a gameplay clip, a design idea or a build. It identifies the most consequential problem it can support with evidence and suggests a test you can run next.
 
-[Download the skill ZIP](https://github.com/robertparkergames/game-slop-check/releases/download/v1.0.0/game-slop-check.zip) · [Read the skill](skills/game-slop-check/SKILL.md) · [Browse the checks](#the-50-checks)
+[Install with npx](#install) · [Download the skill ZIP](https://github.com/robertparkergames/game-slop-check/releases/download/v1.0.0/game-slop-check.zip) · [Read the skill](skills/game-slop-check/SKILL.md) · [Browse the checks](#the-50-checks)
 
 ## Try a review
 
@@ -18,7 +18,33 @@ A screenshot can support a finding about a visible mismatch. It cannot tell you 
 
 ## Install
 
-Use the release asset **game-slop-check.zip**. GitHub’s automatic source archives contain the entire repository. This skill needs no scripts, API keys or extra packages.
+### Codex and Claude Code with npx
+
+With Node.js and npm installed, run the [`npx skills`](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) command for your client from the project root. These commands pin the skill to v1.0.0. For Claude Desktop, [use the ZIP](#claude-desktop-and-manual-installation).
+
+**Preview available skills without installing**
+
+```sh
+npx skills add robertparkergames/game-slop-check@v1.0.0 --list
+```
+
+**Codex**
+
+```sh
+npx skills add robertparkergames/game-slop-check@v1.0.0 --skill game-slop-check --agent codex
+```
+
+**Claude Code**
+
+```sh
+npx skills add robertparkergames/game-slop-check@v1.0.0 --skill game-slop-check --agent claude-code
+```
+
+For both clients, use `--agent codex --agent claude-code` in the same command. Start a fresh session in the project and try the prompt below for your client.
+
+### Claude Desktop and manual installation
+
+Download [**game-slop-check.zip**](https://github.com/robertparkergames/game-slop-check/releases/download/v1.0.0/game-slop-check.zip). Claude Desktop uses the intact ZIP. For a manual Codex or Claude Code installation, extract it as shown below.
 
 | Client | Setup | Start a review |
 |---|---|---|
@@ -27,26 +53,6 @@ Use the release asset **game-slop-check.zip**. GitHub’s automatic source archi
 | [Claude Desktop and Claude.ai](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Enable file creation and skills. Under **Plugins → Add → Upload plugin**, upload the intact ZIP and enable the skill. | “Use game-slop-check on this clip.” |
 
 After extraction, look for exactly one `game-slop-check/` folder containing `SKILL.md`. Start a fresh session in the project. If Claude shows the older sidebar, use **Customize → Skills → + → Create skill → Upload a skill**. Cowork uses skills enabled in your Claude account.
-
-### GitHub CLI option
-
-With a recent GitHub CLI, preview the pinned release and run the install command for your project’s client.
-
-```sh
-gh skill preview robertparkergames/game-slop-check game-slop-check@v1.0.0
-```
-
-**Codex**
-
-```sh
-gh skill install robertparkergames/game-slop-check game-slop-check@v1.0.0 --agent codex --scope project
-```
-
-**Claude Code**
-
-```sh
-gh skill install robertparkergames/game-slop-check game-slop-check@v1.0.0 --agent claude-code --scope project
-```
 
 ## The 50 checks
 

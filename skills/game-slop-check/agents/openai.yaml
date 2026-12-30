@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Slop Check"
+  short_description: "Find weak spots in a game and plan the next playtest"
+  default_prompt: "Use $game-slop-check to review this game, rank the most important findings, and tell me how to verify each one."
